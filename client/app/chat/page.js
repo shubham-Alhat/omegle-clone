@@ -1,7 +1,7 @@
 "use client";
 
 import { ICE_SERVERS } from "@/lib/webrtc";
-import { actionAsyncStorage } from "next/dist/server/app-render/action-async-storage.external";
+
 import { useCallback, useEffect, useRef, useState } from "react";
 
 export default function ChatPage() {
